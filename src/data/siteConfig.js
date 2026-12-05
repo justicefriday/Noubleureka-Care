@@ -11,5 +11,5 @@ export const site = {
   email: "nobleureka@gmail.com",
   whatsappHref: `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`,
   hours: "8:00 AM - 4:00 PM",
-  areasServed: "Ontario Canada",
+  areasServed: "Durham Region: Whitby, Ajax, Pickering and Oshawa",
 };

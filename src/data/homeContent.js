@@ -1,6 +1,6 @@
 export const hero = {
   badge: "Home Health Care & Assistance",
-  title: "Compassionate care, right at home.",
+  title: "Dependable home health care, built around you",
   text: "Personal support, companionship and nursing support for seniors and families who want dependable help in familiar surroundings.",
   points: ["Trained, caring support workers", "Care plans built around you", "Free assessment, no pressure"],
 };

@@ -1,30 +1,30 @@
 export const faqs = [
   {
     q: "What services do you offer?",
-    a: "We offer personal support workers, companionship and home making, physical assistance, meal preparation, hygiene support, errands, dementia support and nursing support.",
+    a: "We offer personalized support services including companionship, physical assistance, dementia support, meal preparation, nursing support, errands and hygiene support, and more.",
   },
   {
     q: "How do I get started?",
-    a: "Call us or submit the care request form. We’ll contact you to arrange a free assessment and talk through your needs.",
+    a: "You can reach us by phone, email or social media, or fill out our care request form. We will contact you to arrange a free assessment as soon as we receive your request.",
   },
   {
     q: "Is the assessment really free?",
-    a: "Please confirm and edit this answer to match your policy.",
+    a: "Absolutely. Your assessment is completely free, with no obligation.",
   },
   {
     q: "Which areas do you serve?",
-    a: "Please add the cities and regions you serve.",
+    a: "We currently serve the Durham Region, including Whitby, Ajax, Pickering and Oshawa.",
   },
   {
     q: "Can I choose how often care happens?",
-    a: "Please describe your scheduling options, such as hourly visits, daily care or occasional support.",
+    a: "Absolutely. You are our main concern, so you decide the schedule. You can choose the times of care and options such as regular visits or occasional support.",
   },
   {
     q: "How are your caregivers selected and trained?",
-    a: "Please describe your screening, training and supervision process.",
+    a: "You can trust us with your care. Your health needs are overseen by our team of licensed and qualified nurses and personal support workers. They are selected for their experience, education, and clinical and community expertise, and for their solid background in supporting clients with diverse needs.",
   },
   {
     q: "How much does care cost?",
-    a: "Please add how pricing works, or explain that it depends on the services and hours needed.",
+    a: "The cost depends on your specific care needs. We want to meet your physical and health needs with exceptional care. To learn more about the cost of care, contact us to arrange a free assessment online or in person.",
   },
 ];
